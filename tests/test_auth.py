@@ -91,7 +91,7 @@ def test_login_nonexistent_user(app):
 # ---------------------------------------------------------------------------
 
 def test_logout_then_protected_redirect(app):
-    """로그아웃 후 보호 페이지(/) 접근 시 /login 리다이렉트."""
+    """로그아웃 후 보호 페이지(/emp_dash) 접근 시 /login 리다이렉트."""
     with TestClient(app, raise_server_exceptions=True) as c:
         # 로그인
         c.post(
@@ -102,7 +102,7 @@ def test_logout_then_protected_redirect(app):
         # 로그아웃
         c.get("/logout", follow_redirects=False)
         # 보호 페이지 접근
-        resp = c.get("/", follow_redirects=False)
+        resp = c.get("/emp_dash", follow_redirects=False)
         assert resp.status_code == 303
         loc = resp.headers.get("location", "")
         assert "login" in loc

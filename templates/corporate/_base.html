@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title | default('코리아웰페어넘버원 · 웰페어넘버원') }}</title>
+    <meta name="description" content="코리아웰페어넘버원(웰페어넘버원) - 장애인 구직활동 지원 및 배리어프리 공유오피스, AI/ERP 스마트 워크허브 플랫폼">
+    <meta property="og:title" content="코리아웰페어넘버원 | 웰페어넘버원">
+    <meta property="og:description" content="장애인 구직활동 지원과 쾌적한 배리어프리 공유오피스를 제공하는 사회적 가치 혁신 플랫폼">
+
+    <!-- Google Fonts: Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Corporate Custom CSS -->
+    <link rel="stylesheet" href="/static/css/corporate.css">
+</head>
+<body id="top">
+
+<!-- Floating Quick Menu (Reference Style) -->
+<div id="qkMenu" aria-label="빠른 메뉴">
+    <h2><span>QUICK</span></h2>
+    <ul>
+        <li>
+            <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-user-tie"></i>
+                <span>장애인<br>구직관리</span>
+            </a>
+        </li>
+        <li>
+            <a href="https://erp.wno1.kr" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-laptop-house"></i>
+                <span>장애인<br>업무지원</span>
+            </a>
+        </li>
+        <li>
+            <a href="/office">
+                <i class="fas fa-building"></i>
+                <span>공유오피스<br>안내</span>
+            </a>
+        </li>
+        <li>
+            <a href="/company">
+                <i class="fas fa-landmark"></i>
+                <span>회사소개</span>
+            </a>
+        </li>
+        <li>
+            <a href="/support#contact">
+                <i class="fas fa-headset"></i>
+                <span>문의안내</span>
+            </a>
+        </li>
+        <li>
+            <a href="#top">
+                <i class="fas fa-chevron-up"></i>
+                <span>TOP</span>
+            </a>
+        </li>
+    </ul>
+</div>
+
+<!-- Header -->
+<header id="mHeader">
+    <div class="header-inner">
+        <div class="logo">
+            <a href="/">
+                <span class="logo-mark">W1</span>
+                <span class="logo-text">
+                    <strong>코리아웰페어넘버원</strong>
+                    <span>웰페어넘버원 · Welfare No.1</span>
+                </span>
+            </a>
+        </div>
+
+        <nav class="gnbWrap" aria-label="주 메뉴">
+            <ul class="gnb-menu">
+                <li>
+                    <a href="/company" class="{% if active_nav == 'company' %}active{% endif %}">웰페어넘버원</a>
+                    <ul class="gnb-sub">
+                        <li><a href="/company">회사소개</a></li>
+                        <li><a href="/ceo">대표자 소개</a></li>
+                        <li><a href="/company#mou">대외 협력 (MOU)</a></li>
+                        <li><a href="/company#location">오시는 길</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/office" class="{% if active_nav == 'office' %}active{% endif %}">공유오피스·구직지원</a>
+                    <ul class="gnb-sub">
+                        <li><a href="/office">장애인 공유오피스 안내</a></li>
+                        <li><a href="/office#job-support">장애인 구직활동 지원</a></li>
+                        <li><a href="/office#smart-hub">AI/ERP 스마트 워크허브</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/business" class="{% if active_nav == 'business' %}active{% endif %}">핵심사업영역</a>
+                    <ul class="gnb-sub">
+                        <li><a href="/business#media">미디어·콘텐츠 및 언론</a></li>
+                        <li><a href="/business#social">사회공헌 및 문화·행사</a></li>
+                        <li><a href="/business#edu">교육 및 인재양성</a></li>
+                        <li><a href="/business#infra">유통·제조 및 복지 인프라</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/support" class="{% if active_nav == 'support' %}active{% endif %}">고객지원</a>
+                    <ul class="gnb-sub">
+                        <li><a href="/support#faq">자주 묻는 질문</a></li>
+                        <li><a href="/support#contact">문의 및 안내</a></li>
+                        <li><a href="/login">사내 포털 로그인</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 오른쪽 상단 요청 링크: 장애인 구직관리 / 장애인 업무지원 -->
+        <div class="header-actions">
+            <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer" class="btn-top-recruit">
+                <i class="fas fa-briefcase"></i> 장애인 구직관리
+            </a>
+            <a href="https://erp.wno1.kr" target="_blank" rel="noopener noreferrer" class="btn-top-erp">
+                <i class="fas fa-cogs"></i> 장애인 업무지원
+            </a>
+            <button type="button" class="btn-all-menu" id="openMobileMenu" aria-label="전체 메뉴 열기">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+        <div class="mobile-drawer-head">
+            <strong class="fs-6 text-dark">코리아웰페어넘버원</strong>
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="closeMobileMenu">
+                <i class="fas fa-times"></i> 닫기
+            </button>
+        </div>
+        <div class="mobile-cta-group">
+            <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer" style="background:#eff6ff; color:#1d4ed8;">
+                장애인 구직관리
+            </a>
+            <a href="https://erp.wno1.kr" target="_blank" rel="noopener noreferrer" style="background:#1d4ed8; color:#fff;">
+                장애인 업무지원
+            </a>
+        </div>
+        <div class="mobile-nav-group">
+            <a href="/company">웰페어넘버원</a>
+            <ul>
+                <li><a href="/company">회사소개</a></li>
+                <li><a href="/ceo">대표자 소개</a></li>
+                <li><a href="/company#mou">대외 협력 (MOU)</a></li>
+                <li><a href="/company#location">오시는 길</a></li>
+            </ul>
+        </div>
+        <div class="mobile-nav-group">
+            <a href="/office">공유오피스·구직지원</a>
+            <ul>
+                <li><a href="/office">장애인 공유오피스 안내</a></li>
+                <li><a href="/office#job-support">장애인 구직활동 지원</a></li>
+                <li><a href="/office#smart-hub">AI/ERP 스마트 워크허브</a></li>
+            </ul>
+        </div>
+        <div class="mobile-nav-group">
+            <a href="/business">핵심사업영역</a>
+            <ul>
+                <li><a href="/business#media">미디어·콘텐츠 및 언론</a></li>
+                <li><a href="/business#social">사회공헌 및 문화·행사</a></li>
+                <li><a href="/business#edu">교육 및 인재양성</a></li>
+                <li><a href="/business#infra">유통·제조 및 복지 인프라</a></li>
+            </ul>
+        </div>
+        <div class="mobile-nav-group">
+            <a href="/support">고객지원</a>
+            <ul>
+                <li><a href="/support#faq">자주 묻는 질문</a></li>
+                <li><a href="/support#contact">문의 및 안내</a></li>
+                <li><a href="/login">사내 포털 로그인</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<main class="main-content-pad">
+    {% block content %}{% endblock %}
+</main>
+
+<!-- Customer Bar & Footer -->
+<section class="cust-bar">
+    <div class="container">
+        <div class="row g-3 align-items-center">
+            <div class="col-lg-3 col-md-6">
+                <div class="cust-card">
+                    <i class="fas fa-phone-volume"></i>
+                    <div>
+                        <small class="text-muted d-block fw-semibold">CUSTOMER CENTER</small>
+                        <strong class="fs-6 text-dark">051-466-7777 / 242-0001</strong>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="/support#faq" class="cust-card">
+                    <i class="far fa-question-circle"></i>
+                    <div>
+                        <small class="text-muted d-block">FAQ</small>
+                        <strong class="text-dark">자주 묻는 질문</strong>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="/support#contact" class="cust-card">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <div>
+                        <small class="text-muted d-block">CONTACT</small>
+                        <strong class="text-dark">1:1 온라인 문의</strong>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="/company#location" class="cust-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <small class="text-muted d-block">LOCATION</small>
+                        <strong class="text-dark">오시는 길 안내</strong>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="mFooter">
+    <div class="container">
+        <div class="footer-links">
+            <a href="/company">회사소개</a>
+            <a href="/ceo">대표자 소개</a>
+            <a href="/office">공유오피스 안내</a>
+            <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer">장애인 구직관리</a>
+            <a href="https://erp.wno1.kr" target="_blank" rel="noopener noreferrer">장애인 업무지원</a>
+            <a href="/support">고객지원</a>
+        </div>
+        <div class="footer-meta">
+            <p>
+                <strong>상호명:</strong> 코리아웰페어넘버원 (웰페어넘버원) · 희망복지영남방송(주) &nbsp;|&nbsp;
+                <strong>대표이사:</strong> 김명수 (공학박사, 부산광역시 사회복지정책고문) &nbsp;|&nbsp;
+                <strong>사업자등록번호:</strong> 605-86-09979 &nbsp;|&nbsp;
+                <strong>설립일:</strong> 2011년 11월 11일
+            </p>
+            <p>
+                <strong>본사 소재지:</strong> 부산광역시 동구 중앙대로 305, 4층 (초량동, 제이비랩빌딩) &nbsp;|&nbsp;
+                <strong>TEL:</strong> 051-466-7777 / 051-242-0001 &nbsp;|&nbsp;
+                <strong>FAX:</strong> 051-466-5533 &nbsp;|&nbsp;
+                <strong>E-mail:</strong> kmstv0013@hanmail.net
+            </p>
+            <p class="mt-2 text-secondary">
+                Copyright &copy; 코리아웰페어넘버원 · 희망복지영남방송(주) All rights reserved.
+            </p>
+        </div>
+        <div class="footer-sites">
+            <a href="https://www.wbcb.co.kr" target="_blank" rel="noopener noreferrer">한국웰페어뉴스 (wbcb.co.kr)</a>
+            <a href="https://www.wbcb.kr" target="_blank" rel="noopener noreferrer">초대받은 사람들 (wbcb.kr)</a>
+            <a href="https://www.mycontents.kr" target="_blank" rel="noopener noreferrer">연설문24 (mycontents.kr)</a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    (function () {
+        const header = document.getElementById('mHeader');
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 20) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        const drawer = document.getElementById('mobileDrawer');
+        const openBtn = document.getElementById('openMobileMenu');
+        const closeBtn = document.getElementById('closeMobileMenu');
+        if (openBtn && drawer) {
+            openBtn.addEventListener('click', function () {
+                drawer.classList.add('open');
+                drawer.setAttribute('aria-hidden', 'false');
+            });
+        }
+        if (closeBtn && drawer) {
+            closeBtn.addEventListener('click', function () {
+                drawer.classList.remove('open');
+                drawer.setAttribute('aria-hidden', 'true');
+            });
+            drawer.addEventListener('click', function (e) {
+                if (e.target === drawer) {
+                    drawer.classList.remove('open');
+                    drawer.setAttribute('aria-hidden', 'true');
+                }
+            });
+        }
+    })();
+</script>
+{% block extra_scripts %}{% endblock %}
+</body>
+</html>

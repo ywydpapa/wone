@@ -1,0 +1,95 @@
+{% extends "corporate/_base.html" %}
+
+{% block content %}
+<section class="sub-banner">
+    <div class="container">
+        <div class="breadcrumb-text">HOME &gt; 고객지원</div>
+        <h1>고객지원 및 문의 안내</h1>
+        <p>장애인 구직활동 지원, 공유오피스 이용, 기업 연계 고용에 대해 궁금한 점을 확인해 보세요.</p>
+    </div>
+</section>
+
+<section class="corp-section" id="faq">
+    <div class="container">
+        <div class="sec-head text-start mb-4">
+            <span class="eyebrow">FAQ</span>
+            <h2>자주 묻는 질문</h2>
+        </div>
+
+        <div class="accordion" id="corpFaqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        Q. 코리아웰페어넘버원(웰페어넘버원)의 장애인 공유오피스는 어떻게 이용할 수 있나요?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#corpFaqAccordion">
+                    <div class="accordion-body text-secondary">
+                        <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer" class="text-primary fw-bold">장애인 구직관리(recruit.wno1.kr)</a>에 구직 등록을 하시거나, 고객센터(051-466-7777 / 051-242-0001)로 문의하시면 직무 매칭과 함께 배리어프리 공유오피스 배정 안내를 받으실 수 있습니다.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        Q. 장애인 구직관리(recruit.wno1.kr)와 장애인 업무지원(erp.wno1.kr)은 어떻게 다른가요?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#corpFaqAccordion">
+                    <div class="accordion-body text-secondary">
+                        <strong>장애인 구직관리(recruit.wno1.kr)</strong>는 구직자 등록, 채용 공고 확인, 기업 매칭을 위한 채용 포털이며, <strong>장애인 업무지원(erp.wno1.kr)</strong>은 채용 이후 공유오피스 등에서 근무할 때 출퇴근·업무일지·결재·접근성 도구를 지원하는 스마트 워크허브(ERP) 시스템입니다.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                        Q. 장애인 고용을 희망하는 기업도 상담을 받을 수 있나요?
+                    </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#corpFaqAccordion">
+                    <div class="accordion-body text-secondary">
+                        네. 별도의 사무공간 개조 없이도 웰페어넘버원의 공유오피스와 AI/ERP 업무지원 시스템을 활용하여 장애인 근로자를 채용·관리할 수 있도록 맞춤형 직무 컨설팅을 제공합니다. 전화 또는 이메일(kmstv0013@hanmail.net)로 문의해 주세요.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="corp-section corp-section-soft" id="contact">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="story-panel">
+                    <h3 class="fw-bold mb-3"><i class="fas fa-headset text-primary me-2"></i>문의 및 안내</h3>
+                    <p class="text-secondary">코리아웰페어넘버원 · 희망복지영남방송(주) 대표 연락처입니다.</p>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong>대표전화:</strong> 051-466-7777 / 051-242-0001</li>
+                        <li class="mb-2"><strong>팩스번호:</strong> 051-466-5533</li>
+                        <li class="mb-2"><strong>이메일:</strong> kmstv0013@hanmail.net</li>
+                        <li><strong>본사 주소:</strong> 부산광역시 동구 중앙대로 305, 4층 (초량동, 제이비랩빌딩)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="story-panel">
+                    <h3 class="fw-bold mb-3"><i class="fas fa-sign-in-alt text-primary me-2"></i>관련 서비스 바로가기</h3>
+                    <p class="text-secondary">원하시는 포털로 바로 이동하실 수 있습니다.</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://recruit.wno1.kr" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary fw-bold text-start">
+                            <i class="fas fa-briefcase me-2"></i> 장애인 구직관리 (recruit.wno1.kr)
+                        </a>
+                        <a href="https://erp.wno1.kr" target="_blank" rel="noopener noreferrer" class="btn btn-primary fw-bold text-start">
+                            <i class="fas fa-cogs me-2"></i> 장애인 업무지원 (erp.wno1.kr)
+                        </a>
+                        <a href="/login" class="btn btn-outline-dark fw-bold text-start">
+                            <i class="fas fa-lock me-2"></i> 사내 통합 포털 로그인
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

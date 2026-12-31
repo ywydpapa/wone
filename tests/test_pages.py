@@ -13,6 +13,12 @@ import pytest
 # 파라미터 없는 라우트
 SIMPLE_ROUTES = [
     "/",
+    "/company",
+    "/ceo",
+    "/office",
+    "/business",
+    "/support",
+    "/portal",
     "/emp_dash",
     "/manage_dash",
     "/workers",
@@ -76,7 +82,7 @@ SIMPLE_ROUTES = [
 
 # 비로그인 시 리다이렉트를 확인할 대표 라우트
 GUARDED_ROUTES_SAMPLE = [
-    "/",
+    "/portal",
     "/emp_dash",
     "/erp_dash",
     "/community",

@@ -9,7 +9,7 @@ from core.deps import check_login, get_current_user, templates, require_admin
 router = APIRouter()
 
 
-@router.get("/", response_class=HTMLResponse)
+@router.get("/portal", response_class=HTMLResponse)
 async def index(request: Request):
     if not check_login(request):
         return RedirectResponse(url="/login", status_code=303)

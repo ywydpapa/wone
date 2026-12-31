@@ -8,7 +8,7 @@ from starlette.middleware.sessions import SessionMiddleware
 import dotenv
 
 from core.db import run_migrations
-from routers import auth, dashboard, jobs, community, erp, resume, contact, profile, info, apps
+from routers import auth, corporate, dashboard, jobs, community, erp, resume, contact, profile, info, apps
 
 dotenv.load_dotenv()
 
@@ -52,6 +52,7 @@ app.add_middleware(
 os.makedirs("static/uploads/erp", exist_ok=True)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
+app.include_router(corporate.router)
 app.include_router(auth.router)
 app.include_router(dashboard.router)
 app.include_router(jobs.router)
