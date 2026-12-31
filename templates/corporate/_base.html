@@ -3,10 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page_title | default('코리아웰페어넘버원 · 웰페어넘버원') }}</title>
-    <meta name="description" content="코리아웰페어넘버원(웰페어넘버원) - 장애인 구직활동 지원 및 배리어프리 공유오피스, AI/ERP 스마트 워크허브 플랫폼">
-    <meta property="og:title" content="코리아웰페어넘버원 | 웰페어넘버원">
-    <meta property="og:description" content="장애인 구직활동 지원과 쾌적한 배리어프리 공유오피스를 제공하는 사회적 가치 혁신 플랫폼">
+    <title>{{ page_title | default('코리아웰페어넘버원 | 웰페어넘버원') }}</title>
+    <meta name="description" content="{{ meta_description | default('웰페어넘버원(코리아웰페어넘버원) - 장애인 구직활동 지원 및 배리어프리 공유오피스, AI/ERP 스마트 워크허브 플랫폼') }}">
+    <meta name="keywords" content="웰페어넘버원, 코리아웰페어넘버원, 장애인 공유오피스, 장애인 구직활동 지원, 장애인 구직관리, 장애인 업무지원, 희망복지영남방송, WNO1">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="{{ site_base_url | default('https://www.wno1.kr') }}{{ request.url.path }}">
+
+    {% if naver_verification %}
+    <meta name="naver-site-verification" content="{{ naver_verification }}">
+    {% endif %}
+    {% if google_verification %}
+    <meta name="google-site-verification" content="{{ google_verification }}">
+    {% endif %}
+
+    <!-- Open Graph (네이버·다음·카카오·SNS 공유 최적화) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="코리아웰페어넘버원 | 웰페어넘버원">
+    <meta property="og:title" content="{{ page_title | default('코리아웰페어넘버원 | 웰페어넘버원') }}">
+    <meta property="og:description" content="{{ meta_description | default('장애인 구직활동 지원과 쾌적한 배리어프리 공유오피스를 제공하는 사회적 가치 혁신 플랫폼') }}">
+    <meta property="og:url" content="{{ site_base_url | default('https://www.wno1.kr') }}{{ request.url.path }}">
+    <meta property="og:image" content="{{ site_base_url | default('https://www.wno1.kr') }}/static/images/ceo_kim.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page_title | default('코리아웰페어넘버원 | 웰페어넘버원') }}">
+    <meta name="twitter:description" content="{{ meta_description | default('장애인 구직활동 지원과 쾌적한 배리어프리 공유오피스 플랫폼') }}">
+
+    <!-- Structured Data (JSON-LD: 구글·네이버 브랜드 엔티티 인식용) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "코리아웰페어넘버원",
+      "alternateName": ["웰페어넘버원", "희망복지영남방송(주)", "Welfare No.1", "WNO1"],
+      "url": "{{ site_base_url | default('https://www.wno1.kr') }}",
+      "telephone": "+82-51-466-7777",
+      "email": "kmstv0013@hanmail.net",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "중앙대로 305, 4층 (초량동, 제이비랩빌딩)",
+        "addressLocality": "동구",
+        "addressRegion": "부산광역시",
+        "addressCountry": "KR"
+      }
+    }
+    </script>
 
     <!-- Google Fonts: Noto Sans KR -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
