@@ -952,17 +952,23 @@ ul, ol {
     text-align: center;
 }
 
-.ceo-avatar {
-    width: 96px;
-    height: 96px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.16);
-    border: 3px solid rgba(255, 255, 255, 0.35);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 38px;
-    margin: 0 auto 16px;
+.ceo-photo-wrap {
+    width: 180px;
+    height: 220px;
+    margin: 0 auto;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    background: #b8cae6;
+}
+
+.ceo-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
 }
 
 /* Responsive */
